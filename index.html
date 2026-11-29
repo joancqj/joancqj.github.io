@@ -7,32 +7,46 @@
 <meta name="description" content="Joan Chu is Head of Content and Social Media Manager at Kapas Living. A visual storyteller turning ideas into content that connects.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500&family=Alegreya+Sans:wght@400;500;700&family=Noto+Serif:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#ffffff; --ink:#1c1c1e; --muted:#62666a; --line:#e3e5e6; --accent:#4f6f82; --wash:#f3f5f6;
-  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
-  --sans:"Karla","Helvetica Neue",Arial,sans-serif;
+  --paper:#ffffff; --ink:#1c1c1e; --muted:#6f7377; --line:#e3e5e6; --accent:#4f6f82; --wash:#f3f5f6; --yellow:#e5d826;
+  --serif:"Alegreya",Georgia,"Times New Roman",serif;
+  --sans:"Alegreya Sans","Helvetica Neue",Arial,sans-serif;
+  --ui:"Open Sans","Helvetica Neue",Arial,sans-serif;
   color-scheme:light;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.65 var(--sans)}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.6 var(--sans)}
 a{color:var(--accent)}
 a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 header{text-align:center;padding:40px 0 8px}
-.name{font:500 clamp(34px,6vw,52px)/1 var(--serif);letter-spacing:.06em;margin:0;color:var(--ink);text-decoration:none;display:inline-block}
-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 28px;margin:22px 0 0;padding-bottom:14px;border-bottom:1px solid var(--line)}
-nav a{color:var(--muted);text-decoration:none;font-size:15px;padding:6px 0;border-bottom:2px solid transparent}
+.name{font:700 clamp(30px,5.2vw,44px)/1 "Noto Serif",Georgia,serif;letter-spacing:.03em;text-transform:uppercase;margin:0;color:var(--ink);text-decoration:none;display:inline-block}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 30px;margin:22px 0 0;padding-bottom:16px;border-bottom:1px solid var(--line)}
+nav a{color:var(--muted);text-decoration:none;font:400 12.5px var(--ui);letter-spacing:.06em;text-transform:uppercase;padding:6px 0;border-bottom:2px solid transparent}
 nav a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--accent)}
 nav a:hover{color:var(--ink)}
-main{padding:40px 0 72px}
+main{padding:32px 0 72px}
 h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;line-height:1.15}
-.hero-line{font-size:clamp(30px,5vw,50px);max-width:20ch;margin:36px 0 18px;font-weight:400}
+.hero{position:relative;height:clamp(380px,66vh,620px);overflow:hidden;background:#000}
+.slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.6s ease;filter:grayscale(.85) contrast(1.05)}
+.slide.on{opacity:1;animation:drift 9s ease-out forwards}
+@keyframes drift{from{transform:scale(1)}to{transform:scale(1.09)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.6))}
+.hero-text{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;gap:14px}
+.kicker{color:var(--yellow);font:700 clamp(12px,1.9vw,15px)/1.6 var(--ui);letter-spacing:.03em;text-transform:uppercase;max-width:46ch;margin:0}
+.hero-line{font:400 clamp(38px,7vw,68px)/1.1 var(--serif);color:#fff;margin:6px 0}
+.btn{display:inline-block;margin-top:14px;padding:12px 26px;background:#fff;color:#111;font:600 12.5px var(--ui);letter-spacing:.1em;text-transform:uppercase;text-decoration:none}
+.btn:hover{background:var(--yellow);color:#111}
+.profile{margin-top:48px;padding:56px 40px;background:linear-gradient(rgba(0,0,0,.72),rgba(0,0,0,.72)),url(photo.jpg) center/cover;display:grid;grid-template-columns:minmax(220px,360px) 1fr;gap:44px;align-items:center}
+.profile img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:68% 30%;display:block;border:1px solid var(--line)}
+.profile h2{font-size:clamp(34px,5vw,48px);margin-bottom:8px}
+.profile .role{color:var(--accent);font-size:13px;letter-spacing:.16em;text-transform:uppercase;margin:0 0 16px}
 .lede{font-size:19px;max-width:58ch;color:var(--ink)}
 .photo{width:100%;height:auto;display:block;aspect-ratio:3/2;object-fit:cover;background:var(--wash)}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:48px}
 .entry{display:block;padding:24px;border:1px solid var(--line);text-decoration:none;color:var(--ink)}
 .entry:hover{border-color:var(--accent)}
 .entry h3{font-size:28px;margin-bottom:6px}
@@ -62,11 +76,34 @@ h2.sub{font-size:28px;margin:48px 0 18px}
 .tags li{border:1px solid var(--line);padding:4px 12px;font-size:15px}
 .contact-big{font:400 clamp(26px,4.4vw,40px)/1.2 var(--serif);word-break:break-word}
 footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:14.5px;text-align:center}
+.kicker-sm{color:var(--accent);font-size:13px;letter-spacing:.2em;text-transform:uppercase;margin:0 0 8px}
+.case-title{font-size:clamp(28px,4.4vw,40px);margin-bottom:22px;max-width:24ch}
+.brief{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));margin:0 0 24px;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.brief div{padding:16px 18px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.brief dt{color:var(--muted);font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}
+.brief dd{margin:0}
+.story{max-width:62ch;margin:0 0 8px}
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.pillars div{padding:22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.pillars h3{font-size:24px;margin-bottom:6px}
+.pillars p{margin:0;color:var(--muted);font-size:16px}
+.process{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0;counter-reset:s}
+.process li{counter-increment:s;border:1px solid var(--line);padding:8px 16px;font-size:15px}
+.process li::before{content:counter(s) "  ";color:var(--accent)}
+.profile{color:#fff}
+.profile>div{text-align:center}
+.profile h2{font:500 clamp(34px,5vw,46px)/1.1 var(--sans);color:#fff;margin-bottom:10px}
+.profile .role{color:#fff;font:700 clamp(17px,2.4vw,22px)/1.45 var(--sans);letter-spacing:.04em;text-transform:none;margin:0 0 16px}
+.profile .role span{color:#c9ced1}
+.profile .lede{color:#f1f2f3;font-size:19px;max-width:46ch;margin:0 auto}
 @media (max-width:720px){
-  .split,.cols{grid-template-columns:1fr}
+  .pillars{grid-template-columns:1fr}
+  .split,.cols,.profile{grid-template-columns:1fr}
+  .profile{padding:32px 22px}
   .work li{grid-template-columns:1fr}
   body{font-size:16.5px}
 }
+@media (prefers-reduced-motion:reduce){.slide,.slide.on{transition:none;animation:none}}
 </style>
 </head>
 <body>
@@ -84,9 +121,22 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
 <main class="wrap">
 
   <section data-view="home">
-    <img class="photo" src="photo.jpg" alt="Joan Chu reading on a sofa among soft pillows in a calm living room" width="1200" height="800">
-    <h1 class="hero-line">A visual storyteller with nearly 7 years of turning ideas into content that connects.</h1>
-    <p class="lede">I’m Joan, Head of Content and Social Media Manager at Kapas Living. I lead content from first idea to final edit: strategy, scripting, filming, editing and publishing.</p>
+    <div class="hero" id="hero" aria-label="Slideshow of Joan’s work and photography">
+      <div class="hero-text">
+        <p class="kicker">A visual storyteller with nearly 7 years of turning</p>
+        <h1 class="hero-line">ideas into content</h1>
+        <p class="kicker">that connects</p>
+        <a class="btn" href="#social">View my work</a>
+      </div>
+    </div>
+    <div class="profile">
+      <img src="portrait.jpg" alt="Joan Chu holding her phone in a mirror beside a candle and dried flowers" width="327" height="325">
+      <div>
+        <h2>Joan Chu</h2>
+        <p class="role">Social Media Manager • Head of Content<br>at <span>Kapas Living</span></p>
+        <p class="lede">I turn ideas into visuals that resonate, leading content from concept to execution: strategy, scripting, filming, editing and publishing for a home and living brand.</p>
+      </div>
+    </div>
     <div class="split">
       <a class="entry" href="#social"><h3>Social media</h3><p>Strategy, campaigns and results across Instagram and TikTok.</p></a>
       <a class="entry" href="#video"><h3>Video</h3><p>Scripting, directing, filming and editing for Kapas Living.</p></a>
@@ -95,26 +145,37 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
 
   <section data-view="social" hidden>
     <h1 class="page-title">Social media</h1>
-    <p class="intro">I run Instagram and TikTok for Kapas Living, a Malaysian home and living brand, and lead a small content team. I plan the content, direct it, and track what works.</p>
+    <p class="intro">One brand, told in depth. Here is how I build a voice for Kapas Living across Instagram and TikTok.</p>
 
-    <h2 class="sub">Recent results</h2>
-    <p class="range">Instagram @kapasliving, last 90 days</p>
-    <div class="stats">
-      <div class="stat"><b>930,526</b><span>views, 91.6% from people who don’t follow yet</span></div>
-      <div class="stat"><b>21,638</b><span>followers</span></div>
-      <div class="stat"><b>4,181</b><span>profile visits</span></div>
-      <div class="stat"><b>606</b><span>external link taps</span></div>
-    </div>
-    <p class="range" style="margin-top:26px">TikTok @kapasliving, 1 Aug to 11 Nov 2026</p>
-    <div class="stats">
-      <div class="stat"><b>+1,737</b><span>net followers, up 29.3% on the previous period</span></div>
-      <div class="stat"><b>709,842</b><span>people reached</span></div>
-      <div class="stat"><b>3,114</b><span>shares</span></div>
-      <div class="stat"><b>100</b><span>website clicks, up 20.5%</span></div>
+    <p class="kicker-sm">Case study</p>
+    <h2 class="case-title">Kapas Living: giving a home brand its voice</h2>
+    <dl class="brief">
+      <div><dt>Role</dt><dd>Head of Content and Social Media Manager, Oct 2024 to present</dd></div>
+      <div><dt>Platforms</dt><dd>Instagram and TikTok</dd></div>
+      <div><dt>Markets</dt><dd>Malaysia and Singapore</dd></div>
+      <div><dt>Team</dt><dd>I direct a content hire and train interns</dd></div>
+    </dl>
+    <p class="story">Kapas Living is a Malaysian home and living brand known for its bedding. The brief: grow its digital presence and give it a voice people recognise, with content that connects instead of just selling.</p>
+
+    <h2 class="sub">How I approach the content</h2>
+    <div class="pillars">
+      <div><h3>Founder-led storytelling</h3><p>Putting the people behind the brand on camera, from the hidden costs of opening a store to the story of how the business began.</p></div>
+      <div><h3>Humor-led ads</h3><p>Scripted, light-hearted ads that let the product live inside a story.</p></div>
+      <div><h3>Creative campaigns</h3><p>Concept-driven campaigns planned from first idea to publishing.</p></div>
+      <div><h3>Launches and announcements</h3><p>Bringing the audience along for big moments, like our first retail store.</p></div>
     </div>
 
-    <h2 class="sub">Selected work</h2>
-    <ul class="work" id="work-social"></ul>
+    <h2 class="sub">My process</h2>
+    <ol class="process">
+      <li>Idea</li><li>Script</li><li>Shoot</li><li>Edit</li><li>Publish</li><li>Review what worked</li>
+    </ol>
+
+    <h2 class="sub">Story: opening our first store</h2>
+    <p class="story">Three pieces that follow the journey, from the hidden costs to the announcement and the backstory behind the brand.</p>
+    <ul class="work" id="work-store"></ul>
+
+    <h2 class="sub">More campaigns</h2>
+    <ul class="work" id="work-more"></ul>
   </section>
 
   <section data-view="video" hidden>
@@ -171,20 +232,20 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
 <script>
 /* EDIT HERE: add, remove or fix your work samples. tabs: "social" and/or "video". */
 var WORK = [
-  { title: "Founder storytelling: the hidden costs of opening a store", roles: "Ideation, filming, editing, scripting, directing", platform: "TikTok", url: "https://www.tiktok.com/@kapasliving/video/7487220097426197767", tabs: ["social","video"] },
-  { title: "Creative campaign", roles: "Ideation, scripting, directing", platform: "Instagram", url: "https://www.instagram.com/reel/DT2ceQoE0k7/", tabs: ["social"] },
-  { title: "New store announcement", roles: "Ideation, scripting, directing", platform: "Instagram", url: "https://www.instagram.com/reel/DSCw4Zak1gN/", tabs: ["social"] },
-  { title: "Humor-led ads", roles: "Ideation, scripting, directing, filming", platform: "TikTok", url: "", tabs: ["social","video"] },
-  { title: "Founder-led storytelling: the store opening and the business backstory", roles: "Ideation, filming, editing, scripting, directing", platform: "TikTok", url: "https://www.tiktok.com/@kapasliving/video/7477512327877741840", tabs: ["social","video"] }
+  { group: "store", title: "Founder storytelling: the hidden costs of opening a store", roles: "Ideation, filming, editing, scripting, directing", platform: "TikTok", url: "https://www.tiktok.com/@kapasliving/video/7487220097426197767", tabs: ["social","video"] },
+  { group: "more", title: "Creative campaign", roles: "Ideation, scripting, directing", platform: "Instagram", url: "https://www.instagram.com/reel/DT2ceQoE0k7/", tabs: ["social"] },
+  { group: "store", title: "New store announcement", roles: "Ideation, scripting, directing", platform: "Instagram", url: "https://www.instagram.com/reel/DSCw4Zak1gN/", tabs: ["social"] },
+  { group: "more", title: "Humor-led ads", roles: "Ideation, scripting, directing, filming", platform: "TikTok", url: "", tabs: ["social","video"] },
+  { group: "store", title: "Founder-led storytelling: the store opening and the business backstory", roles: "Ideation, filming, editing, scripting, directing", platform: "TikTok", url: "https://www.tiktok.com/@kapasliving/video/7477512327877741840", tabs: ["social","video"] }
 ];
 
-function renderWork(id, tab){
+function renderWork(id, tab, group){
   var ul = document.getElementById(id);
-  WORK.filter(function(w){ return w.tabs.indexOf(tab) > -1; }).forEach(function(w){
+  WORK.filter(function(w){ return w.tabs.indexOf(tab) > -1 && (!group || w.group === group); }).forEach(function(w){
     var li = document.createElement("li");
     var h = document.createElement("h3"); h.textContent = w.title; li.appendChild(h);
     var r = document.createElement("span"); r.className = "roles";
-    r.textContent = w.roles || "Role details coming"; li.appendChild(r);
+    r.textContent = (w.roles || "Role details coming") + (w.result ? " · Result: " + w.result : ""); li.appendChild(r);
     if (w.url) {
       var a = document.createElement("a"); a.href = w.url; a.target = "_blank"; a.rel = "noopener";
       a.textContent = "Watch on " + (w.platform || "social"); li.appendChild(a);
@@ -194,8 +255,20 @@ function renderWork(id, tab){
     ul.appendChild(li);
   });
 }
-renderWork("work-social","social");
+renderWork("work-store","social","store");
+renderWork("work-more","social","more");
 renderWork("work-video","video");
+
+/* Optional: add  result: "your number or outcome"  to any item above to show it. */
+/* EDIT HERE: add image filenames (uploaded next to index.html) to make the hero slideshow move. */
+var HERO = ["photo.jpg","group.jpg"];
+(function(){
+  var hero=document.getElementById("hero"), slides=[], i=0;
+  HERO.forEach(function(f,n){var d=document.createElement("div");d.className="slide"+(n?"":" on");d.style.backgroundImage='url("'+f+'")';hero.insertBefore(d,hero.firstChild);slides.push(d);});
+  if(slides.length>1 && !window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+    setInterval(function(){slides[i].classList.remove("on");i=(i+1)%slides.length;slides[i].classList.add("on");},6000);
+  }
+})();
 
 var VIEWS = ["home","social","video","about","contact"];
 function show(){
