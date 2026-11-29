@@ -261,7 +261,7 @@ renderWork("work-video","video");
 
 /* Optional: add  result: "your number or outcome"  to any item above to show it. */
 /* EDIT HERE: add image filenames (uploaded next to index.html) to make the hero slideshow move. */
-var HERO = ["photo.jpg","group.jpg"];
+var HERO = ["photo.jpg"];
 (function(){
   var hero=document.getElementById("hero"), slides=[], i=0;
   HERO.forEach(function(f,n){var d=document.createElement("div");d.className="slide"+(n?"":" on");d.style.backgroundImage='url("'+f+'")';hero.insertBefore(d,hero.firstChild);slides.push(d);});
