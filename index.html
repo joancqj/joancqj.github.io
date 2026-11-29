@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joan Chu · Content and Social Media</title>
+<meta name="description" content="Joan Chu is Head of Content and Social Media Manager at Kapas Living. A visual storyteller turning ideas into content that connects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Karla:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#ffffff; --ink:#1c1c1e; --muted:#62666a; --line:#e3e5e6; --accent:#4f6f82; --wash:#f3f5f6;
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Karla","Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.65 var(--sans)}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{text-align:center;padding:40px 0 8px}
+.name{font:500 clamp(34px,6vw,52px)/1 var(--serif);letter-spacing:.06em;margin:0;color:var(--ink);text-decoration:none;display:inline-block}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 28px;margin:22px 0 0;padding-bottom:14px;border-bottom:1px solid var(--line)}
+nav a{color:var(--muted);text-decoration:none;font-size:15px;padding:6px 0;border-bottom:2px solid transparent}
+nav a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--accent)}
+nav a:hover{color:var(--ink)}
+main{padding:40px 0 72px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;line-height:1.15}
+.hero-line{font-size:clamp(30px,5vw,50px);max-width:20ch;margin:36px 0 18px;font-weight:400}
+.lede{font-size:19px;max-width:58ch;color:var(--ink)}
+.photo{width:100%;height:auto;display:block;aspect-ratio:3/2;object-fit:cover;background:var(--wash)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px}
+.entry{display:block;padding:24px;border:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.entry:hover{border-color:var(--accent)}
+.entry h3{font-size:28px;margin-bottom:6px}
+.entry p{margin:0;color:var(--muted);font-size:16px}
+section[data-view]{max-width:none}
+.page-title{font-size:clamp(32px,5vw,44px);margin-bottom:12px}
+.intro{max-width:60ch;color:var(--muted);margin:0 0 36px}
+h2.sub{font-size:28px;margin:48px 0 18px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.stat{padding:20px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat b{display:block;font:500 34px/1.1 var(--serif);color:var(--ink)}
+.stat span{font-size:14.5px;color:var(--muted)}
+.range{font-size:14.5px;color:var(--muted);margin:0 0 10px}
+.work{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.work li{display:grid;grid-template-columns:1.2fr 1fr auto;gap:8px 24px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line)}
+.work h3{font-size:24px}
+.work .roles{color:var(--muted);font-size:15.5px}
+.work a{font-weight:600;white-space:nowrap}
+.pending{color:var(--muted);font-style:italic}
+.role-block{margin:0 0 34px;max-width:70ch}
+.role-block h3{font-size:26px}
+.role-block .when{color:var(--muted);font-size:15px;margin:2px 0 10px}
+.role-block ul{margin:0;padding-left:20px}
+.role-block li{margin:4px 0}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.tags li{border:1px solid var(--line);padding:4px 12px;font-size:15px}
+.contact-big{font:400 clamp(26px,4.4vw,40px)/1.2 var(--serif);word-break:break-word}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:14.5px;text-align:center}
+@media (max-width:720px){
+  .split,.cols{grid-template-columns:1fr}
+  .work li{grid-template-columns:1fr}
+  body{font-size:16.5px}
+}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <a class="name" href="#home">Joan Chu</a>
+  <nav aria-label="Main">
+    <a href="#home" data-nav="home">Home</a>
+    <a href="#social" data-nav="social">Social media</a>
+    <a href="#video" data-nav="video">Video</a>
+    <a href="#about" data-nav="about">About</a>
+    <a href="#contact" data-nav="contact">Contact</a>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <section data-view="home">
+    <img class="photo" src="photo.jpg" alt="Joan Chu reading on a sofa among soft pillows in a calm living room" width="1200" height="800">
+    <h1 class="hero-line">A visual storyteller with nearly 7 years of turning ideas into content that connects.</h1>
+    <p class="lede">I’m Joan, Head of Content and Social Media Manager at Kapas Living. I lead content from first idea to final edit: strategy, scripting, filming, editing and publishing.</p>
+    <div class="split">
+      <a class="entry" href="#social"><h3>Social media</h3><p>Strategy, campaigns and results across Instagram and TikTok.</p></a>
+      <a class="entry" href="#video"><h3>Video</h3><p>Scripting, directing, filming and editing for Kapas Living.</p></a>
+    </div>
+  </section>
+
+  <section data-view="social" hidden>
+    <h1 class="page-title">Social media</h1>
+    <p class="intro">I run Instagram and TikTok for Kapas Living, a Malaysian home and living brand, and lead a small content team. I plan the content, direct it, and track what works.</p>
+
+    <h2 class="sub">Recent results</h2>
+    <p class="range">Instagram @kapasliving, last 90 days</p>
+    <div class="stats">
+      <div class="stat"><b>930,526</b><span>views, 91.6% from people who don’t follow yet</span></div>
+      <div class="stat"><b>21,638</b><span>followers</span></div>
+      <div class="stat"><b>4,181</b><span>profile visits</span></div>
+      <div class="stat"><b>606</b><span>external link taps</span></div>
+    </div>
+    <p class="range" style="margin-top:26px">TikTok @kapasliving, 1 Aug to 11 Nov 2026</p>
+    <div class="stats">
+      <div class="stat"><b>+1,737</b><span>net followers, up 29.3% on the previous period</span></div>
+      <div class="stat"><b>709,842</b><span>people reached</span></div>
+      <div class="stat"><b>3,114</b><span>shares</span></div>
+      <div class="stat"><b>100</b><span>website clicks, up 20.5%</span></div>
+    </div>
+
+    <h2 class="sub">Selected work</h2>
+    <ul class="work" id="work-social"></ul>
+  </section>
+
+  <section data-view="video" hidden>
+    <h1 class="page-title">Video</h1>
+    <p class="intro">I’ve shot, edited and hosted video for nearly 7 years. At Kapas Living I script, direct, film and edit short-form stories for Instagram and TikTok.</p>
+    <h2 class="sub">Selected work</h2>
+    <ul class="work" id="work-video"></ul>
+  </section>
+
+  <section data-view="about" hidden>
+    <h1 class="page-title">About</h1>
+    <p class="lede">I’m obsessed with visual storytelling and with bringing unique ideas to life. I started in film school and student television, grew into lifestyle video, and now grow the digital presence of a home and living brand.</p>
+
+    <h2 class="sub">Experience</h2>
+    <div class="role-block">
+      <h3>Head of Content and Social Media Manager, Kapas Living</h3>
+      <p class="when">Oct 2024 to present</p>
+      <ul>
+        <li>Lead social media strategy and content, from campaign planning to filming, editing and publishing.</li>
+        <li>Research trends to shape fresh, relevant content.</li>
+        <li>Create on-brand visuals and video in Canva, CapCut and Premiere Pro.</li>
+        <li>Manage influencer collaborations and community engagement.</li>
+        <li>Oversee a small content team and use performance metrics to refine strategy.</li>
+      </ul>
+    </div>
+    <p class="role-block" style="color:var(--muted)">Earlier: student TV direction and live vision switching at RMITV, event photography and videography, social media and marketing at Club Volataire, and short films with Millennials of Melbourne.</p>
+
+    <div class="cols">
+      <div>
+        <h2 class="sub" style="margin-top:8px">Education</h2>
+        <p>Bachelor of Communications (Media), Film Studies major<br>RMIT Melbourne</p>
+      </div>
+      <div>
+        <h2 class="sub" style="margin-top:8px">Skills</h2>
+        <ul class="tags">
+          <li>Content strategy</li><li>Video production and editing</li><li>Hosting on camera</li><li>Photography</li>
+          <li>Copywriting and scriptwriting</li><li>Social media analytics</li><li>Trend research</li><li>Influencer collaboration</li>
+          <li>Premiere Pro</li><li>CapCut</li><li>Canva</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section data-view="contact" hidden>
+    <h1 class="page-title">Contact</h1>
+    <p class="intro">I’m open to creative roles where I can lead, create and connect. The best way to reach me is by email.</p>
+    <p class="contact-big"><a href="mailto:joannehchu@gmail.com">joannehchu@gmail.com</a></p>
+    <p style="margin-top:18px">Phone: <a href="tel:+60175173033">+60 17 517 3033</a></p>
+  </section>
+
+</main>
+<footer><div class="wrap">© 2026 Joan Chu</div></footer>
+
+<script>
+/* EDIT HERE: add, remove or fix your work samples. tabs: "social" and/or "video". */
+var WORK = [
+  { title: "Founder storytelling: the hidden costs of opening a store", roles: "Ideation, filming, editing, scripting, directing", platform: "TikTok", url: "https://www.tiktok.com/@kapasliving/video/7487220097426197767", tabs: ["social","video"] },
+  { title: "Creative campaign", roles: "Ideation, scripting, directing", platform: "Instagram", url: "https://www.instagram.com/reel/DT2ceQoE0k7/", tabs: ["social"] },
+  { title: "New store announcement", roles: "Ideation, scripting, directing", platform: "Instagram", url: "https://www.instagram.com/reel/DSCw4Zak1gN/", tabs: ["social"] },
+  { title: "Humor-led ads", roles: "Ideation, scripting, directing, filming", platform: "TikTok", url: "", tabs: ["social","video"] },
+  { title: "Founder-led storytelling: the store opening and the business backstory", roles: "Ideation, filming, editing, scripting, directing", platform: "TikTok", url: "https://www.tiktok.com/@kapasliving/video/7477512327877741840", tabs: ["social","video"] }
+];
+
+function renderWork(id, tab){
+  var ul = document.getElementById(id);
+  WORK.filter(function(w){ return w.tabs.indexOf(tab) > -1; }).forEach(function(w){
+    var li = document.createElement("li");
+    var h = document.createElement("h3"); h.textContent = w.title; li.appendChild(h);
+    var r = document.createElement("span"); r.className = "roles";
+    r.textContent = w.roles || "Role details coming"; li.appendChild(r);
+    if (w.url) {
+      var a = document.createElement("a"); a.href = w.url; a.target = "_blank"; a.rel = "noopener";
+      a.textContent = "Watch on " + (w.platform || "social"); li.appendChild(a);
+    } else {
+      var p = document.createElement("span"); p.className = "pending"; p.textContent = "Link coming"; li.appendChild(p);
+    }
+    ul.appendChild(li);
+  });
+}
+renderWork("work-social","social");
+renderWork("work-video","video");
+
+var VIEWS = ["home","social","video","about","contact"];
+function show(){
+  var v = (location.hash || "#home").slice(1);
+  if (VIEWS.indexOf(v) < 0) v = "home";
+  VIEWS.forEach(function(n){
+    document.querySelector('[data-view="'+n+'"]').hidden = (n !== v);
+    var l = document.querySelector('[data-nav="'+n+'"]');
+    if (n === v) l.setAttribute("aria-current","page"); else l.removeAttribute("aria-current");
+  });
+  window.scrollTo(0,0);
+  document.title = (v === "home" ? "Joan Chu · Content and Social Media" : "Joan Chu · " + v.charAt(0).toUpperCase() + v.slice(1));
+}
+window.addEventListener("hashchange", show);
+show();
+</script>
+</body>
+</html>
